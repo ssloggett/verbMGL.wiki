@@ -1,0 +1,1 @@
+$$p(agr_i|context_j) \propto p(context_j|agr_i)p(agr)$$
